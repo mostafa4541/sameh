@@ -1,0 +1,22 @@
+name: TOOLSOULxP - Lifestreamer
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Start Building...
+    runs-on: windows-latest
+    timeout-minutes: 9999
+
+    steps:
+    - name: Downloading & Installing Essentials
+      run: |
+        Invoke-WebRequest -Uri "https://gist.githubusercontent.com/hamoudii7/x_win10_github_repo/raw/main/Downloads.bat" -OutFile "Downloads.bat"
+        cmd /c Downloads.bat
+
+    - name: TOOLRUN.bat
+      run: cmd /c shou.bat
+
+    - name: like and subscribe
+      run: cmd /c loop.bat
